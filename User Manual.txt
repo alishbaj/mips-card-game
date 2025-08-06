@@ -1,0 +1,31 @@
+﻿Created By: Reem Husein and Alishba Jafri
+Class Section: CS 2340.004 - Dr. Nhut Nguyen
+Date: 11/19/2024
+
+
+User Manual
+
+
+Hello and welcome to the Multiply Easy card matching game! 
+
+
+This program replicates the multiply easy card matching game, also known as concentration. (Here is the link to the game: https://www.mathsisfun.com/games/math-match-game.html).
+You will be prompted to select a card that has either an integer or an expression hidden under the card. After the card is revealed, you will be prompted to select another card from that contains the same result as your previous selection. Once all the cards have been matched, you win the game!
+
+
+Before you start, make sure:
+* You are using MARS Plus on a Windows computer.
+* The following six files are open in MARS: 
+   1. Main.asm
+   2. DisplayBoard.asm
+   3. GameLogic.asm
+   4. PromptsAndGraphics.asm
+   5. ValidateInput.asm
+   6. Sound.asm
+* All six files have been saved, there is no asterisk next to the file name.
+   * E.g.: “DisplayBoard.asm*” indicates that DisplayBoard has not been saved.
+* The “Initialize program counter to global ‘main’ if defined” and “Assemble all files in directory” options from the “Settings” tab have been check-marked.
+* The console is expanded to the top of the window and the register file on the right has been hidden. This is to ensure an optimal experience while playing our game.
+
+
+Once you have done all the above, assemble files by clicking the tool icon, then click run. The game should be displayed on the console. Read the rules and then you are ready to have fun!
